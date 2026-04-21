@@ -1,0 +1,12 @@
+1776810660s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/demixed/data/.zarray?versionId=22Fu77N5ORzLibp50ckK0V5FR8aA8WVt
+1776810660s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fdemixed%2Fdata%2F.zarray&download=true
+1776810660s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/dff/data/.zarray?versionId=0QadiCoDNB6JA3PAndpdvhrdWEfPNFIp
+1776810660s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fdff%2Fdata%2F.zarray&download=true
+1776810661s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/events/data/.zarray?versionId=gLiIYSjanbE.8q6g4wocpGIiDMAW7UCx
+1776810661s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fevents%2Fdata%2F.zarray&download=true
+1776810662s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/neuropil_corrected/data/.zarray?versionId=8hEIYxiHv5WKWBmgWhQoL0D310Op69r2
+1776810662s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fneuropil_corrected%2Fdata%2F.zarray&download=true
+1776810662s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/neuropil_fluorescence/data/.zarray?versionId=ivHrSYEdaFHGe02zl1hBWRr266e8r_of
+1776810662s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fneuropil_fluorescence%2Fdata%2F.zarray&download=true
+1776810662s 1 https://dandiarchive.s3.amazonaws.com/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/processing/plane-5/raw/data/.zarray?versionId=XKxBx6GPJ8uUhAswa_WhU2tsQ.4ZYqD9
+1776810662s 1 https://api.dandiarchive.org/api/zarr/757d64e8-9449-40d9-a333-47f07aae75e0/files?prefix=processing%2Fplane-5%2Fraw%2Fdata%2F.zarray&download=true
